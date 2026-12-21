@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>王小明｜個人履歷</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --surface: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --accent: #2563eb;
+      --border: #e5e7eb;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 { font-size: 2rem; font-weight: 700; }
+    .role { color: var(--accent); font-weight: 600; margin-top: 4px; }
+    .contact { font-size: 0.92rem; color: var(--muted); text-align: right; }
+    .contact a { color: var(--text); text-decoration: none; }
+    .contact a:hover { color: var(--accent); }
+    section { margin-top: 28px; }
+    h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      padding-left: 10px;
+      border-left: 4px solid var(--accent);
+    }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag {
+      background: #eff6ff;
+      color: var(--accent);
+      font-size: 0.88rem;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+    .item { margin-bottom: 18px; }
+    .item-head { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+    .item-title { font-weight: 700; }
+    .item-time { color: var(--muted); font-size: 0.9rem; }
+    ul { padding-left: 20px; margin-top: 6px; }
+    li { margin-bottom: 4px; }
+    .btn-print {
+      margin-top: 24px;
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      cursor: pointer;
+    }
+    @media (max-width: 600px) {
+      .container { padding: 24px; }
+      .contact { text-align: left; }
+    }
+    @media print {
+      body { background: #fff; padding: 0; }
+      .container { box-shadow: none; border: none; padding: 0; }
+      .btn-print { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div>
+        <h1>王小明</h1>
+        <div class="role">前端工程師／專案企劃（請替換為你的職稱）</div>
+      </div>
+      <div class="contact">
+        <div>Email：<a href="mailto:name@example.com">name@example.com</a></div>
+        <div>電話：0912-345-678</div>
+        <div>地點：台灣</div>
+      </div>
+    </header>
+
+    <section>
+      <h2>個人簡介</h2>
+      <p>
+        具備 X 年實務經驗，擅長將複雜需求轉化為清楚易用的產品與工作流程，重視溝通效率、細節品質與可落地的成果。
+      </p>
+    </section>
+
+    <section>
+      <h2>核心技能</h2>
+      <div class="tags">
+        <span class="tag">技能一</span>
+        <span class="tag">技能二</span>
+        <span class="tag">專案管理</span>
+        <span class="tag">跨部門協作</span>
+        <span class="tag">資料整理與分析</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>工作經歷與代表專案</h2>
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">公司名稱或專案名稱 — 你的角色</span>
+          <span class="item-time">2024 - 至今</span>
+        </div>
+        <ul>
+          <li>負責項目與具體做法（建議寫出做了什麼、解決什麼問題）。</li>
+          <li>量化成果（例如：縮短處理時間 30%、提升轉換率或完成幾項交付）。</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>學歷</h2>
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">學校名稱 — 科系名稱</span>
+          <span class="item-time">畢業年份</span>
+        </div>
+      </div>
+    </section>
+
+    <button class="btn-print" onclick="window.print()">列印 / 存成 PDF</button>
+  </main>
+</body>
+</html>
